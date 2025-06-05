@@ -37,6 +37,15 @@
     width: 120vh;
 }
 
+.img-custom-3 {
+    height: 60vh;
+}
+
+.card-img-top {
+  height: 30vh;
+  object-fit: cover;
+}
+
 .link-custom{
     text-decoration: none;
     color: rgb(158, 232, 255);
